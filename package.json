@@ -37,18 +37,18 @@
 		"ci": "bun run check && bun run build"
 	},
 	"dependencies": {
-		"@lucide/solid": "1.73.0",
-		"@solidjs/web": "2.0.0-rc.22",
-		"solid-js": "2.0.0-rc.22"
+		"@lucide/solid": "1.78.0",
+		"@solidjs/web": "2.0.3",
+		"solid-js": "2.0.3"
 	},
 	"devDependencies": {
-		"@solidjs/vite-plugin": "3.0.0-next.57",
+		"@solidjs/vite-plugin": "3.0.1",
 		"@tailwindcss/vite": "4.3.5",
-		"@types/bun": "1.4.4",
+		"@types/bun": "1.4.5",
 		"@types/chrome": "0.3.7",
 		"lightningcss": "1.33.0",
-		"oxlint": "1.94.0",
-		"oxlint-tsgolint": "7.0.2007",
+		"oxlint": "1.95.0",
+		"oxlint-tsgolint": "7.0.2008",
 		"tailwindcss": "4.3.5",
 		"typescript": "7.0.2",
 		"vite": "8.3.8"
@@ -56,7 +56,7 @@
 	"devEngines": {
 		"packageManager": {
 			"name": "bun",
-			"version": "1.4.4",
+			"version": "1.4.5",
 			"onFail": "download"
 		}
 	}
